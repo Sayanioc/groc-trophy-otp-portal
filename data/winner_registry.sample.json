@@ -1,0 +1,21 @@
+[
+  {
+    "resultId": "DEMO-R001",
+    "category": "Demo Category",
+    "event": "Demo Event",
+    "eventType": "Single",
+    "position": "1st",
+    "participants": [
+      "Demo Winner"
+    ],
+    "guardians": [
+      "Demo Guardian"
+    ],
+    "mobileMatchStatus": "DEMO",
+    "requiredPhotoCount": 1,
+    "isActive": false,
+    "sourceRow": 0,
+    "primaryMobileE164": "",
+    "suggestedMobileE164": ""
+  }
+]

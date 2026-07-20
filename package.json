@@ -1,0 +1,36 @@
+{
+  "name": "groc-trophy-otp-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "seed:registry": "node scripts/seed-private-registry.mjs",
+    "validate:registry": "node scripts/validate-private-registry.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.2",
+    "exceljs": "^4.4.0",
+    "jose": "^6.1.0",
+    "jszip": "^3.10.1",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-easy-crop": "^5.5.0",
+    "sharp": "^0.34.0",
+    "twilio": "^6.0.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "packageManager": "pnpm@11.12.0"
+}

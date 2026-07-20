@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+private/*
+!private/.gitkeep
+local-data/
+*.log
+.DS_Store

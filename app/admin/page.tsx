@@ -1,0 +1,3 @@
+export const dynamic = "force-dynamic";
+import { isAdmin } from "@/lib/session";import { repository } from "@/lib/repository";import AdminLogin from "@/components/AdminLogin";import AdminDashboard from "@/components/AdminDashboard";
+export default async function Admin(){if(!(await isAdmin()))return <main className="shell"><section className="hero"><h1>Printing team administration</h1><p>Review, approve and export photographs.</p></section><AdminLogin/></main>;const repo=repository();const results=await repo.listAllResults();const submissions=await repo.listSubmissions();return <AdminDashboard results={results} submissions={submissions}/>}

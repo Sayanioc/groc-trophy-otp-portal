@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: groc-trophy-otp-portal
+    runtime: docker
+    plan: starter
+    autoDeploy: false
+    healthCheckPath: /
